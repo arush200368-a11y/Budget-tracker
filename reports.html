@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports | Personal Budget Tracker</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>My Personal Budget Tracker</h1><nav class="nav"><a href="index.html" class="">Dashboard</a><a href="transactions.html" class="">Transactions</a><a href="add.html" class="">Add Transaction</a><a href="reports.html" class="active">Reports</a><a href="about.html" class="">About</a></nav></header>
+<main>
+<h2>Reports</h2><p class="intro">A simple breakdown of your current totals.</p>
+<section class="grid">
+ <div class="card"><h3>Income entries</h3><p class="amount" id="incomeCount">0</p></div>
+ <div class="card"><h3>Expense entries</h3><p class="amount" id="expenseCount">0</p></div>
+ <div class="card"><h3>Savings rate</h3><p class="amount" id="savingsRate">0%</p></div>
+</section>
+<section class="panel"><h2>Income vs Expense</h2><p id="reportSummary" class="muted"></p><div class="table-wrap" id="categorySummary"></div></section>
+</main><footer>Personal Budget Tracker · Manage your money simply</footer>
+<script src="script.js"></script></body></html>
